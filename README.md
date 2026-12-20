@@ -13,5 +13,5 @@ Planned Features:-
 * Interactive Streamlit web interface.
 * Identification of potentially complex code sections for further review.
 * Support for analyzing specific folders or directories within a repository.
-* Potential automated detection of code issues to assist with code review.
+* Potential automated detection of code issues to assist with code reviews.
 * Designed as an extensible prototype that can be customized for different developer and organizational requirements.
