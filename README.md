@@ -8,7 +8,7 @@ I also plan to develop a Streamlit-based web interface that will allow users to 
 Planned Features:-
 * Full-stack application for GitHub repository complexity analysis.
 * Analysis based on multiple code-complexity metrics.
-* Integration with the GitHub API to retrieve repository information.
+* Integration with the GitHub API to retrieve repository informations.
 * Planned integration with OpenAI API and LangChain for AI-assisted code analysis.
 * Interactive Streamlit web interface.
 * Identification of potentially complex code sections for further review.
